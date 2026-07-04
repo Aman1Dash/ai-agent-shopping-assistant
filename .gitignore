@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+
+store.db
+
+.streamlit/secrets.toml
+
+.vscode/
+.idea/
+
+*.log
+
+temp/
